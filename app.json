@@ -1,0 +1,11 @@
+{
+  "android": {
+    "package": "com.shiv114.ecommerceapp"
+  },
+  "ios": {
+    "bundleIdentifier": "com.shiv114.ecommerceapp",
+    "infoPlist": {
+      "ITSAppUsesNonExemptEncryption": false
+    }
+  }
+}

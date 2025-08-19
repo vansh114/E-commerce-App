@@ -1,0 +1,11 @@
+{
+  "name": "ecommerce-app",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix server\" \"npm run android --prefix mobile\""
+  },
+  "dependencies": {
+    "concurrently": "^9.2.0",
+    "expo": "^53.0.20"
+  }
+}

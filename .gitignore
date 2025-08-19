@@ -1,0 +1,97 @@
+# =====================
+# Common ignores
+# =====================
+
+# Node modules
+node_modules/
+
+# Environment variables
+.env
+
+# apk
+application-6091535b-4307-420d-9e60-aefa4715615e.apk
+
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
+*.swp
+*.swo
+
+# Build outputs
+dist/
+build/
+
+# Cache
+.cache/
+.tmp/
+
+# =====================
+# Expo / React Native (mobile/)
+# =====================
+
+# Expo specific
+.expo/
+.expo-shared/
+
+# Metro bundler cache
+.metro-cache/
+
+# Android / iOS build (if ejected)
+android/
+ios/
+
+# Fastlane build artifacts
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+
+# React Native Debugger
+*.reduxstate
+
+# =====================
+# Backend / Server (server/)
+# =====================
+
+# TypeScript build files (if using TS)
+*.tsbuildinfo
+
+# PM2 logs (if using PM2)
+pm2.log
+pids
+*.pid
+*.seed
+
+# Coverage reports
+coverage/
+
+# Local database files
+*.sqlite
+*.db
+
+# =====================
+# Other
+# =====================
+
+# VSCode settings
+.vscode/
+
+# Idea project files
+.idea/
+
+# Local environment overrides
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
